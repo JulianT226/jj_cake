@@ -1,0 +1,20 @@
+/** Sage accent — reads well for a home / upkeep app */
+const tintColorLight = '#2d6a4f';
+const tintColorDark = '#95d5b2';
+
+export default {
+  light: {
+    text: '#000',
+    background: '#fff',
+    tint: tintColorLight,
+    tabIconDefault: '#ccc',
+    tabIconSelected: tintColorLight,
+  },
+  dark: {
+    text: '#fff',
+    background: '#000',
+    tint: tintColorDark,
+    tabIconDefault: '#ccc',
+    tabIconSelected: tintColorDark,
+  },
+};
